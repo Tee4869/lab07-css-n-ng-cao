@@ -12,7 +12,7 @@ Bài lab thực hành các kỹ thuật CSS nâng cao: Float, Positioning, Multi
 - **GitHub Pages:** https://tee4869.github.io/lab07-css-n-ng-cao/
 
 ## Các bài đã hoàn thành
-- Exercise 7.7 → Exercise 7.19
+- Exercise 7.1 → Exercise 7.19
 
 ## Công nghệ sử dụng
 - HTML5
